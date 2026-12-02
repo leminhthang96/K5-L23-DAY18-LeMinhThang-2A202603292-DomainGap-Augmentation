@@ -1,0 +1,16 @@
+{
+  "note": "Kết hợp 30 ảnh thật, 100 ảnh synthetic đã lọc và augmentation.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "hsv_v": 0.3,
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

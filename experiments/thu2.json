@@ -1,0 +1,13 @@
+{
+  "note": "Kết hợp 30 ảnh thật và 100 ảnh synthetic đã lọc để giảm Domain Gap.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

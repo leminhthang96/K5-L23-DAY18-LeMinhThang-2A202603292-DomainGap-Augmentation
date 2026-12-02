@@ -1,0 +1,13 @@
+{
+  "note": "Kết hợp 30 ảnh thật và toàn bộ 112 ảnh synthetic đã lọc, không dùng augmentation.",
+  "real": 1,
+  "synth": {
+    "count": 112,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
